@@ -1,4 +1,4 @@
-Welcome to the sysmonitor wiki!
+Welcome to the sysmonitor wiki!/n
 This project is developed by Ankit and Jyadeep as a part of Final year project in BE.
 This project is available as OPEN SOURCE.
 To Run this project you need QtOpensource environment(32-bit).
