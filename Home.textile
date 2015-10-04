@@ -15,10 +15,15 @@ To make things work
 
 
 TESTED SYSTEMS AND THEIR ENVIRONMENTS:
-*uname -a* -->3.16.0-50-generic #66~14.04.1-Ubuntu SMP Thu Sep 10 17:04:58 UTC 2015 i686 i686 i686 GNU/Linux
-*gcc --version* --> gcc (Ubuntu 4.8.4-2ubuntu1~14.04) 4.8.4
+#**uname -a**
+3.16.0-50-generic #66~14.04.1-Ubuntu SMP Thu Sep 10 17:04:58 UTC 2015 i686 i686 i686 GNU/Linux
+
+#**gcc --version**
+gcc (Ubuntu 4.8.4-2ubuntu1~14.04) 4.8.4
 Copyright (C) 2013 Free Software Foundation, Inc.
 This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
-*qmake --version*-->QMake version 3.0
+
+#**qmake --version**
+QMake version 3.0
 Using Qt version 5.2.1 in /usr/lib/i386-linux-gnu
